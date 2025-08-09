@@ -1,0 +1,8 @@
+# Our Digital Cookbook
+2
+3 ## Aloo Gobi
+4 Ingredients:
+5 - 2 potatoes
+6 - 1 cauliflower
+7 - 1 onion
+8 - Spices
